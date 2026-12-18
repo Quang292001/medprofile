@@ -1,0 +1,16 @@
+# Medical team's spec for the structured report (SYNTHETIC values for demo only,
+# not medical advice). Edit this file, not the code, to change thresholds.
+version: 1
+markers:
+  glucose:        {source: lab,        label: Fasting glucose,  unit: mg/dL, low: 70,  high: 99}
+  hba1c:          {source: lab,        label: HbA1c,            unit: "%",    low: 4.0, high: 5.6}
+  ldl:            {source: lab,        label: LDL cholesterol,  unit: mg/dL, low: 0,   high: 100}
+  hdl:            {source: lab,        label: HDL cholesterol,  unit: mg/dL, low: 40,  high: 100}
+  triglycerides:  {source: lab,        label: Triglycerides,    unit: mg/dL, low: 0,   high: 150}
+  crp:            {source: lab,        label: CRP,              unit: mg/L,  low: 0,   high: 3}
+  vitamin_d:      {source: lab,        label: Vitamin D,        unit: ng/mL, low: 30,  high: 100}
+  resting_hr:     {source: wearable,   label: Resting heart rate, unit: bpm, low: 50,  high: 85}
+  sleep_hours:    {source: wearable,   label: Sleep per night,  unit: h,     low: 7,   high: 9}
+  steps_per_day:  {source: wearable,   label: Steps per day,    unit: steps, low: 7000, high: 30000}
+  biological_age: {source: epigenetic, label: Biological age,   unit: years, rule: age_delta, max_delta: 2}
+  apoe_e4_copies: {source: genetic,    label: APOE e4 copies,   unit: copies, low: 0, high: 0}

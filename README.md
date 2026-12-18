@@ -6,6 +6,8 @@ All data in this repo is synthetic; the reference ranges are demo values, not me
 
 Built as a portfolio project for a Junior Software Engineer role in health-tech.
 
+![API docs (Swagger UI)](docs/api-docs.png)
+
 ## What it demonstrates
 
 | Area | Where |
